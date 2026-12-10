@@ -1,6 +1,6 @@
 # progress.md — project status
 
-**Last updated:** 2026-12-10 by Lukas's Claude (initial setup)
+**Last updated:** 2026-12-10 by Lukas's Claude (added Kristian)
 
 Update this file at the end of every session. Move items between sections. Keep it short.
 

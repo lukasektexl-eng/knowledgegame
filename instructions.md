@@ -11,9 +11,9 @@ Repo is a browser game where players guess numbers (heights, distances, weights,
 | Human | GitHub | Notes |
 |---|---|---|
 | Lukas | lukasektexl-eng | Repo owner |
-| Friend | (add GitHub name here) | Add yourself and your first name in the log file names |
+| Kristian | (add GitHub username here) | Collaborator on the repo; use `kristian` in log file names |
 
-Use your first name in lowercase in log file names (for example `lukas`, `friendname`).
+Use your first name in lowercase in log file names (for example `lukas`, `kristian`).
 
 ## 3. Daily workflow
 

@@ -8,7 +8,7 @@ Every Claude session on this project, from either person, adds **one file** here
 
 Examples:
 - `2026-12-10_lukas_initial-setup.md`
-- `2026-12-11_friendname_scoring-function.md`
+- `2026-12-11_kristian_scoring-function.md`
 
 If you have two sessions on the same day and topic, add `-2`.
 
@@ -24,4 +24,5 @@ One file per session means two people never have merge conflicts in the logs. Do
 
 Newest first. Add one line per log.
 
+- 2026-12-10 — [lukas / add-kristian](2026-12-10_lukas_add-kristian.md)
 - 2026-12-10 — [lukas / initial-setup](2026-12-10_lukas_initial-setup.md)
